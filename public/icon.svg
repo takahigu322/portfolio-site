@@ -1,26 +1,15 @@
-<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    @media (prefers-color-scheme: light) {
-      .background { fill: black; }
-      .foreground { fill: white; }
-    }
-    @media (prefers-color-scheme: dark) {
-      .background { fill: white; }
-      .foreground { fill: black; }
-    }
-  </style>
-  <g clip-path="url(#clip0_7960_43945)">
-    <rect class="background" width="180" height="180" rx="37" />
-    <g style="transform: scale(95%); transform-origin: center">
-      <path class="foreground"
-        d="M101.141 53H136.632C151.023 53 162.689 64.6662 162.689 79.0573V112.904H148.112V79.0573C148.112 78.7105 148.098 78.3662 148.072 78.0251L112.581 112.898C112.701 112.902 112.821 112.904 112.941 112.904H148.112V126.672H112.941C98.5504 126.672 86.5638 114.891 86.5638 100.5V66.7434H101.141V100.5C101.141 101.15 101.191 101.792 101.289 102.422L137.56 66.7816C137.255 66.7563 136.945 66.7434 136.632 66.7434H101.141V53Z" />
-      <path class="foreground"
-        d="M65.2926 124.136L14 66.7372H34.6355L64.7495 100.436V66.7372H80.1365V118.47C80.1365 126.278 70.4953 129.958 65.2926 124.136Z" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1932 1932">
+  <style>.edge{fill:none;stroke:none}@media (prefers-color-scheme:dark){.edge{stroke:#fff;stroke-opacity:.22}}</style>
+  <defs><clipPath id="globe"><circle cx="975.4" cy="984.6" r="279.1"/></clipPath></defs>
+  <rect width="1932" height="1932" rx="322" fill="#000"/>
+  <rect class="edge" x="30" y="30" width="1872" height="1872" rx="292" stroke-width="60"/>
+  <g fill="none" stroke="#F6C069">
+    <path d="M125 985C407.1 559.9 697.9 440 974 440S1540.9 559.9 1823 985C1540.9 1408.3 1250.1 1527.8 974 1527.8S407.1 1408.3 125 985Z" stroke-width="94.5" stroke-linejoin="round"/>
+    <circle cx="975.4" cy="984.6" r="252" stroke-width="56.1"/>
+    <g clip-path="url(#globe)">
+      <path d="M975.4 732.6Q772.6 984.6 975.4 1236.6M975.4 732.6Q1178.1 984.6 975.4 1236.6" stroke-width="56.1"/>
+      <path d="M683.4 900.6H1267.4M683.4 1068.6H1267.4" stroke-width="56.8"/>
     </g>
+    <path d="M818.1 673.6H665.4V826.4M1132.6 673.6H1285.4V826.4M665.4 1142.9V1295.6H818.1M1285.4 1142.9V1295.6H1132.6" stroke-width="48.9"/>
   </g>
-  <defs>
-    <clipPath id="clip0_7960_43945">
-      <rect width="180" height="180" fill="white" />
-    </clipPath>
-  </defs>
 </svg>
