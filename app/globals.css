@@ -76,9 +76,9 @@
 }
 
 @theme inline {
-  --font-sans: "Geist", "Geist Fallback";
+  --font-sans: "Geist", "Noto Sans JP", "Geist Fallback", sans-serif;
   /* Added JetBrains Mono for dev-style headings */
-  --font-mono: "JetBrains Mono", "Geist Mono", monospace;
+  --font-mono: "JetBrains Mono", "Noto Sans JP", "Geist Mono", monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -155,4 +155,26 @@
 .animate-floor {
   /* speed from 1.5s to 0.5s (3x faster) */
   animation: moveFloor 0.5s linear infinite;
+}
+
+/* Inspection scan line for the hero anomaly map */
+@keyframes scan {
+  0% {
+    left: 0%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.animate-scan {
+  animation: scan 3.2s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scan,
+  .animate-floor,
+  .animate-blink {
+    animation: none;
+  }
 }
